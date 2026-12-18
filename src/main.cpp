@@ -1,4 +1,5 @@
 #include <iostream>
+#include "Utils.h"
 using namespace std;
 
 int main() {
@@ -9,8 +10,7 @@ int main() {
         cout << "2. Menaxho anetaret\n";
         cout << "3. Huazimet\n";
         cout << "0. Dil\n";
-        cout << "Zgjedhja: ";
-        cin >> zgjedhja;
+        zgjedhja = lexoNumer("Zgjedhja: ");
 
         switch (zgjedhja) {
             case 1: cout << "Moduli i librave (Ensar)\n"; break;
